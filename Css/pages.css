@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "VT323", monospace;
+}
+
+body {
+  background-color: #b9dbff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto auto;
+  gap: 10px;
+  padding: 10px;
+}
+
+header,
+.hero,
+.info ul,
+.back {
+  background-color: aliceblue;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 6px 6px rgb(108, 171, 203);
+}
+
+header {
+  text-align: center;
+  font-size: 25px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.hero img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 7px 7px rgb(90, 156, 192);
+}
+
+.hero p {
+  background-color: aliceblue;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 6px 6px rgb(108, 171, 203);
+  font-size: 26px; /* bigger text */
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.info ul {
+  margin-top: 10px;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.info li {
+  background-color: #bfe0ff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 5px 5px rgb(90, 156, 192);
+  font-size: 22px;
+}
+
+.back {
+  text-align: center;
+}
+
+.back a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #bfe0ff;
+  padding: 15px 25px;
+  color: black;
+  font-family: "Press Start 2P", cursive;
+  font-size: 16px;
+  box-shadow: 5px 5px rgb(90, 156, 192);
+}
+
+/*Effectes*/
+
+.back a:hover {
+  box-shadow: 6px 6px rgb(38, 100, 136);
+}
+
+.info li:hover {
+  box-shadow: 5px 5px rgb(36, 87, 114);
+}
+
+.hero img:hover {
+  box-shadow: 7px 7px rgb(38, 100, 136);
+}
+.hero p:hover {
+  box-shadow: 6px 6px rgb(38, 100, 136);
+}
