@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DW</title>
-    <link rel="stylesheet" href="/Css/style.css" />
+    <link rel="stylesheet" href="Css/style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
       rel="stylesheet"
@@ -24,14 +24,13 @@
         <p>☁️ Una pàgina amb alguns núvols ☁️</p>
       </header>
 
-      <nav>
+      <nav class="nav-interactive">
         <ul class="nav-main">
           <li><a href="pages/Cumuls.html">Cúmuls</a></li>
           <li><a href="pages/Estrats.html">Estrats</a></li>
           <li><a href="pages/Nimbostrats.html">Nimbostrats</a></li>
           <li><a href="pages/Cumulonimbus.html">Cumulonimbus</a></li>
         </ul>
-
         <ul class="nav-extra">
           <li><a href="pages/Comparació.html">Comparació</a></li>
         </ul>
@@ -59,6 +58,65 @@
           altoestrat, nimboestrat, estratocúmul, estrat, cúmul i cumulonimbe.
           Cada un d’aquests gèneres pot presentar-se en diferents espècies.
         </p>
+      </section>
+
+      <section class="cards">
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2>Sabies que...?</h2>
+              <p>Quant pot pesar un núvol cúmul típic?</p>
+              <button
+                class="card-btn"
+                onclick="this.closest('.card').classList.toggle('flipped')"
+              >
+                Veure resposta
+              </button>
+            </div>
+            <div class="card-back">
+              <img src="img/cúmuls.jpg" alt="Cúmuls" />
+              <p>
+                Un núvol cúmul pot pesar fins a <strong>500.000 kg</strong>, tot
+                i que flota gràcies a les corrents d'aire calent.
+              </p>
+              <button
+                class="card-btn"
+                onclick="this.closest('.card').classList.toggle('flipped')"
+              >
+                Tornar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <h2>Sabies que...?</h2>
+              <p>A quina alçada es formen els cumulonimbus?</p>
+              <button
+                class="card-btn"
+                onclick="this.closest('.card').classList.toggle('flipped')"
+              >
+                Veure resposta
+              </button>
+            </div>
+            <div class="card-back">
+              <img src="img/cumulonimbus.jpg" alt="Cumulonimbus" />
+              <p>
+                Els cumulonimbus poden arribar fins als
+                <strong>18 km</strong> d'alçada, entrant fins i tot a
+                l'estratosfera.
+              </p>
+              <button
+                class="card-btn"
+                onclick="this.closest('.card').classList.toggle('flipped')"
+              >
+                Tornar
+              </button>
+            </div>
+          </div>
+        </div>
       </section>
 
       <footer>

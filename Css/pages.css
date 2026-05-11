@@ -92,10 +92,20 @@ header {
 
 .back a:hover {
   box-shadow: 6px 6px rgb(38, 100, 136);
+  background-color: rgb(79, 140, 209);
 }
 
 .info li:hover {
   box-shadow: 5px 5px rgb(36, 87, 114);
+}
+
+.hero img:hover {
+  rotate: -0.5deg;
+  transform: scale(1.03);
+  filter: brightness(1.1);
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
 }
 
 .hero img:hover {

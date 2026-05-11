@@ -12,9 +12,9 @@ body {
 .grid {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: auto 1fr auto auto auto;
+  grid-template-rows: auto auto auto auto auto auto;
   padding: 10px;
-  height: 100vh;
+  min-height: 100vh;
   gap: 10px;
 }
 
@@ -98,7 +98,7 @@ header {
 }
 
 nav {
-  grid-row: 4/ 5;
+  grid-row: 5 / 6;
   grid-column: 1 / 1;
 }
 
@@ -108,11 +108,130 @@ nav {
 }
 
 footer {
-  grid-row: 5 / 6;
+  grid-row: 6 / 7;
   grid-column: 1 / 1;
 }
 
 /*EFFECTE*/
+
 nav a:hover {
   background-color: rgb(155, 202, 246);
+}
+
+.hero img:hover {
+  rotate: -0.5deg;
+  transform: scale(0.9511);
+  filter: brightness(1.1);
+  transition:
+    transform 0.5s ease,
+    filter 0.5s ease;
+}
+
+.cards {
+  grid-row: 4 / 5;
+  grid-column: 1 / 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 10px;
+}
+
+.card {
+  height: 340px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 8px;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  box-shadow: 6px 6px rgb(108, 171, 203);
+}
+
+.card-front {
+  background-color: aliceblue;
+}
+
+.card-back {
+  background-color: #bfe0ff;
+  transform: rotateY(180deg);
+  padding: 0;
+  gap: 0;
+  justify-content: flex-start;
+}
+
+.card-back img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  display: block;
+}
+
+.card-back p {
+  padding: 12px 16px;
+  flex: 1;
+}
+
+.card-back .card-btn {
+  margin-bottom: 14px;
+}
+
+.card-front h2 {
+  font-family: "Press Start 2P", cursive;
+  font-size: 13px;
+  color: #1a4d6e;
+}
+
+.card-front p,
+.card-back p {
+  font-family: "VT323", monospace;
+  font-size: 22px;
+  color: #333;
+}
+
+.card-btn {
+  font-family: "Press Start 2P", cursive;
+  font-size: 11px;
+  background-color: #7ec8f7;
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  box-shadow: 4px 4px rgb(90, 156, 192);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: rgb(100, 172, 230);
+  transform: scale(1.05);
+  box-shadow: 6px 6px rgb(38, 100, 136);
 }
